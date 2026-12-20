@@ -1,6 +1,7 @@
 import { motion } from "motion/react";
 import type { Dispatch, SetStateAction } from "react";
 import { createPortal } from "react-dom";
+import AddForm from "./smallComponents/AddForm";
 type Props = {
   setShowAddModal: Dispatch<SetStateAction<boolean>>;
 };
@@ -11,7 +12,7 @@ export default function AddModal({ setShowAddModal }: Props) {
       initial={{ opacity: 1 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      transition={{ duration: 0.3 }}
+      transition={{ duration: 0.6 }}
       onClick={(e) => {
         if (e.target === e.currentTarget) {
           setShowAddModal((prev) => !prev);
@@ -19,13 +20,13 @@ export default function AddModal({ setShowAddModal }: Props) {
       }}
     >
       <motion.div
-        className=" w-[80%] h-[80%]  rounded-3xl bg-bg-mid opacity-100 "
+        className=" w-[80%] h-[80%]  rounded-3xl bg-bg-mid opacity-100 p-10"
         initial={{ y: -200, scale: 0.5 }}
         animate={{ y: 0, scale: 1 }}
         exit={{ y: -600, scale: 0.5 }}
         transition={{ duration: 0.6, type: "spring" }}
       >
-        <form action=""></form>
+        <AddForm />
       </motion.div>
     </motion.div>,
     document.body,

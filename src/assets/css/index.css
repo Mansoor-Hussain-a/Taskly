@@ -31,7 +31,7 @@
   --color-notification-dot: #6366f1;
   /* BreakPoints */
   --breakpoint-tablet: 850px;
-  /* BoxSahdow */
+  /* BoxShadow */
   --shadow-primary-shadow: 0 0px 4px var(--color-primary);
-  --shadow-light-shadow: 0 0px 4px var(--color-primary-light);
+  --shadow-light-shadow: 0 0px 3px var(--color-primary-light);
 }

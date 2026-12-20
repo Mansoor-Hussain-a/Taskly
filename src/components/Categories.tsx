@@ -9,11 +9,11 @@ function Categories(): ReactElement {
 
   return (
     <div className="flex gap-5">
-      {categoriesList.map((item: string, index: number): ReactElement => {
+      {categoriesList.map((item: string): ReactElement => {
         return (
           <span
-            key={index}
-            className={` rounded-lg py-1 px-2 ${item === currentCategory ? "bg-primary-glow" : "bg-primary"} cursor-pointer select-none`}
+            key={item}
+            className={` rounded-lg py-1 px-2 ${item === currentCategory ? "bg-primary shadow-primary-shadow" : "bg-bg-mid border-primary-glow border"} cursor-pointer select-none`}
             onClick={() => {
               handleCategories(item);
             }}
