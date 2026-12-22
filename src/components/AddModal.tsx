@@ -20,7 +20,7 @@ export default function AddModal({ setShowAddModal }: Props) {
       }}
     >
       <motion.div
-        className=" w-[80%] h-[80%]  rounded-3xl bg-bg-mid opacity-100 p-10"
+        className=" w-[90%] min-h-[80%]  rounded-3xl bg-bg-mid opacity-100 p-10"
         initial={{ y: -200, scale: 0.5 }}
         animate={{ y: 0, scale: 1 }}
         exit={{ y: -600, scale: 0.5 }}

@@ -1,11 +1,12 @@
 import { Plus } from "lucide-react";
 import handleAddTodo from "../functions/handleAddTodo";
-import Categories from "./Categories";
+import Chips from "./ChipList";
 import { useState } from "react";
 import AddModal from "./AddModal";
 import { AnimatePresence } from "motion/react";
 import Greeting from "./smallComponents/Greeting";
 import SearchList from "./smallComponents/SearchList";
+import categoriesList from "../data/categories";
 
 function DashboardLeft() {
   const [showAddModal, setShowAddModal] = useState(false);
@@ -14,7 +15,7 @@ function DashboardLeft() {
       <div className="flex flex-col  gap-10 px-[10%] justify-center ">
         <Greeting />
         <SearchList />
-        <Categories />
+        <Chips chipsList={categoriesList} />
         <AnimatePresence>
           {showAddModal && <AddModal setShowAddModal={setShowAddModal} />}
         </AnimatePresence>
