@@ -1,3 +1,2 @@
-
-const prioritiesList : [string , string  ,string]= ["Low" , "Medium" , "Hard"]
+const prioritiesList : [string , string  ,string]= ["Low" , "Medium" , "High"]
 export default  prioritiesList
