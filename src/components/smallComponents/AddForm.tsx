@@ -31,7 +31,7 @@ export default function AddForm() {
       </div>
       <div className="flex flex-col gap-2 px-1">
         <label className="text-xl">Category</label>
-        <DropDown dropDownList={categoriesList} />
+        <DropDown dropDownData={categoriesList} />
       </div>
     </form>
   );
