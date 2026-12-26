@@ -35,3 +35,32 @@
   --shadow-primary-shadow: 0 0px 4px var(--color-primary);
   --shadow-light-shadow: 0 0px 3px var(--color-primary-light);
 }
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-primary-glow) transparent;
+  background: var(--color-bg-app);
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+  background: transparent;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--color-primary-glow);
+  border-radius: 4px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+*::-webkit-scrollbar-button,
+*::-webkit-scrollbar-corner {
+  display: none;
+}

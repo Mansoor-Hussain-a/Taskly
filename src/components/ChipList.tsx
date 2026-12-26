@@ -21,7 +21,7 @@ function Chips({ chipsList }: { chipsList: string[] }): ReactElement {
             onClick={() => {
               handleClick(item);
             }}
-            animate={item === currentChip ? { y: 3 } : { scale: 1 }}
+            animate={item === currentChip ? { y: 3 } : { scale: 1, y: 0 }}
             whileHover={item !== currentChip ? { scale: 1.2 } : { scale: 1 }}
             whileFocus={item !== currentChip ? { scale: 1.2 } : { scale: 1 }}
             transition={{ type: "spring", duration: 0.4, bounce: 0.5 }}
