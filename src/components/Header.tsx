@@ -14,17 +14,7 @@ function Header() {
           </ul>
         </div>
       </div>
-      <div className="px-5  tablet:flex ">
-        <div className="bg-fg-mid shadow-light-shadow rounded-lg py-2 px-4 text-text-muted gap-5  w-[clamp(100px,40vw,45vw)] flex">
-          <Search className="hidden text-primary md:block" />
-          <input
-            type="text"
-            className="outline-0 min-w-0"
-            placeholder="Search Tasks"
-            aria-label="Search Tasks"
-          />
-        </div>
-      </div>
+
       {/* {createPortal(<SideMenu />, document.getElementById("appWrapper")!)} */}
     </header>
   );

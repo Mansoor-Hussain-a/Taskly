@@ -2,9 +2,7 @@ import { ChevronDown, Folder, X } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { useRef, useState } from "react";
 import useOutClick from "../hooks/useOutClick";
-import handleKeyDown from "../../functions/handleKeyDown";
-
-import DropDownList from "./DropDownList";
+import DropDownList from "./smallComponents/DropDownList";
 
 export default function DropDown({ dropDownData }: { dropDownData: string[] }) {
   const [showList, setShowList] = useState<boolean>(false);
@@ -30,7 +28,7 @@ export default function DropDown({ dropDownData }: { dropDownData: string[] }) {
         <Folder />
         <input
           type="text"
-          className="flex-1 rounded-lg   outline-0 "
+          className="flex-1 rounded-lg min-w-12   outline-0 "
           placeholder="Enter your category"
           ref={inputRef}
           value={currentSelected ? currentSelected : query}

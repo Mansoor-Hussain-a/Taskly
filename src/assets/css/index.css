@@ -34,6 +34,12 @@
   /* BoxShadow */
   --shadow-primary-shadow: 0 0px 4px var(--color-primary);
   --shadow-light-shadow: 0 0px 3px var(--color-primary-light);
+  /* Text Sizes */
+  --heading-size: clamp(2rem, 5vw, 2.5rem);
+  --menu-heading-size: clamp(1.25rem, 3vw, 2rem);
+  --subtitle-size: clamp(1rem, 2vw, 1.5rem);
+
+  --menu-subtitle-size: clamp(1rem, 2vw, 1.3rem);
 }
 html {
   scrollbar-width: thin;

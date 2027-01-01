@@ -12,12 +12,12 @@ function Chips({ chipsList }: { chipsList: string[] }): ReactElement {
   }
 
   return (
-    <div className="flex gap-5">
+    <div className="flex gap-5 overflow-auto py-5">
       {chipsList.map((item: string): ReactElement => {
         return (
           <motion.span
             key={item}
-            className={` rounded-lg py-1 px-2 outline-0 ${item === currentChip ? "bg-primary shadow-primary-shadow" : "bg-fg-mid border-primary-glow border"} cursor-pointer select-none`}
+            className={` rounded-lg py-1 px-2 outline-0 ${item === currentChip ? "bg-primary shadow-primary-shadow" : "bg-fg-mid border-primary-glow border"} cursor-pointer select-none `}
             onClick={() => {
               handleClick(item);
             }}

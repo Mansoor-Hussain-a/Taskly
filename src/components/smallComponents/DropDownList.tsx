@@ -47,11 +47,11 @@ export default function DropDownList({
                 <motion.li
                   key={item}
                   whileHover={{
-                    padding: "8px",
+                    y: -5,
                     backgroundColor: "#6366f1",
                   }}
                   whileFocus={{
-                    padding: "8px",
+                    y: -5,
                     backgroundColor: "#6366f1",
                   }}
                   transition={{
